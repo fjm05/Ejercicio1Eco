@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle del Anime - Jikan API</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header header-detail">
+    <a href="index.html" class="back-link">← Volver al listado</a>
+  </header>
+
+  <main class="main main-detail">
+    <div id="loading" class="state state-loading" hidden>
+      <div class="spinner"></div>
+      <p>Cargando detalle...</p>
+    </div>
+
+    <div id="error" class="state state-error" hidden>
+      <p class="error-icon">⚠️</p>
+      <p id="error-message">No se pudo cargar el anime.</p>
+      <a href="index.html" class="btn-link">Volver al inicio</a>
+    </div>
+
+    <div id="empty" class="state state-empty" hidden>
+      <p>No se encontró este anime.</p>
+      <a href="index.html" class="btn-link">Volver al inicio</a>
+    </div>
+
+    <article id="detail-content" class="detail-content" hidden>
+      <div class="detail-header">
+        <img id="detail-image" class="detail-image" src="" alt="">
+        <div class="detail-meta">
+          <h1 id="detail-main-title" class="detail-title"></h1>
+          <ul id="detail-titles" class="detail-titles-list"></ul>
+          <dl class="detail-dates">
+            <dt>Fecha de inicio</dt>
+            <dd id="detail-aired-from">—</dd>
+            <dt>Fecha de fin</dt>
+            <dd id="detail-aired-to">—</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="detail-synopsis">
+        <h2>Sinopsis</h2>
+        <p id="detail-synopsis"></p>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
